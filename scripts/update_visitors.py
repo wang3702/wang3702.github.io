@@ -15,6 +15,7 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -24,6 +25,7 @@ SINCE = "2026-11-19"  # first day of counting; keep in sync with VISIT_START in 
 TOKEN = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "visitors.json")
 PAGE = 100
+RETRY_WAITS = (0, 5, 30, 120)  # seconds to wait before each attempt
 
 
 def api(path, **params):
@@ -54,6 +56,19 @@ def fetch_countries():
     return countries
 
 
+def error_detail(exc):
+    """GoatCounter explains errors as {"error": "..."} or {"errors": {...}}."""
+    try:
+        body = exc.read().decode("utf-8", "replace")
+    except Exception:
+        return ""
+    try:
+        d = json.loads(body)
+        return d.get("error") or d.get("errors") or d
+    except ValueError:
+        return body[:200]
+
+
 def load_previous():
     try:
         with open(OUT, encoding="utf-8") as f:
@@ -66,24 +81,31 @@ def main():
     if not TOKEN:
         print("::warning::GOATCOUNTER_TOKEN secret is not set; skipping the visitor map update.")
         return 0
-    try:
-        countries = fetch_countries()
-    except urllib.error.HTTPError as exc:
-        try:  # GoatCounter explains errors as {"error": "..."} or {"errors": {...}}
-            body = exc.read().decode("utf-8", "replace")
-            detail = json.loads(body)
-            detail = detail.get("error") or detail.get("errors") or detail
-        except Exception:
-            detail = body[:200] if "body" in locals() else ""
-        if exc.code in (401, 403):
-            print(f"::error::GoatCounter rejected the API key (HTTP {exc.code}: {detail}). "
-                  "Check that GOATCOUNTER_TOKEN is valid and has the 'Read statistics' permission.")
-            return 1
-        print(f"::error::GoatCounter API error (HTTP {exc.code}: {detail}); keeping the existing map data.")
+    # GoatCounter answers "404 not found" to the first request each day that a
+    # key is used (when it records the key's last-used time); the same request
+    # works a moment later. So retry other errors a few times before failing.
+    errors = []
+    for attempt, wait in enumerate(RETRY_WAITS, start=1):
+        time.sleep(wait)
+        try:
+            countries = fetch_countries()
+            break
+        except urllib.error.HTTPError as exc:
+            detail = error_detail(exc)
+            if exc.code in (401, 403):
+                print(f"::error::GoatCounter rejected the API key (HTTP {exc.code}: {detail}). "
+                      "Check that GOATCOUNTER_TOKEN is valid and has the 'Read statistics' permission.")
+                return 1
+            errors.append(f"HTTP {exc.code}: {detail}")
+        except Exception as exc:  # network errors, bad JSON
+            errors.append(str(exc))
+        print(f"Attempt {attempt} failed: {errors[-1]}", file=sys.stderr)
+    else:
+        print(f"::error::GoatCounter API failed {len(errors)} times "
+              f"({'; '.join(dict.fromkeys(errors))}); keeping the existing map data.")
         return 1
-    except Exception as exc:  # network errors, bad JSON
-        print(f"::warning::Could not reach GoatCounter ({exc}); keeping the existing map data.")
-        return 0
+    if errors:
+        print(f"Succeeded on attempt {len(errors) + 1} after: {'; '.join(dict.fromkeys(errors))}")
 
     previous = load_previous()
     if previous and previous.get("since") == SINCE and previous.get("countries") == countries:

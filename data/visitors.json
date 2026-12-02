@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T09:07Z",
+ "updated": "2026-12-02T03:53Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 67
+   "count": 81
   },
   {
    "id": "SG",
@@ -18,14 +18,19 @@
    "count": 3
   },
   {
+   "id": "CA",
+   "name": "Canada",
+   "count": 2
+  },
+  {
    "id": "JP",
    "name": "Japan",
    "count": 2
   },
   {
-   "id": "CA",
-   "name": "Canada",
-   "count": 1
+   "id": "VN",
+   "name": "Vietnam",
+   "count": 2
   },
   {
    "id": "CN",
@@ -38,8 +43,8 @@
    "count": 1
   },
   {
-   "id": "VN",
-   "name": "Vietnam",
+   "id": "KR",
+   "name": "South Korea",
    "count": 1
   }
  ]

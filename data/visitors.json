@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:12Z",
+ "updated": "2026-12-04T21:15Z",
  "since": "2026-11-19",
  "countries": [
   {
@@ -45,6 +45,11 @@
   {
    "id": "KR",
    "name": "South Korea",
+   "count": 1
+  },
+  {
+   "id": "TW",
+   "name": "Taiwan",
    "count": 1
   }
  ]

@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "profile": "https://scholar.google.com/citations?user=AGS_dK8AAAAJ&hl=en",
   "recent_label": "Since 2021",
   "citations": {
-    "all": 4177,
-    "recent": 4012
+    "all": 4197,
+    "recent": 4033
   },
   "h_index": {
     "all": 28,
     "recent": 28
   },
   "i10_index": {
-    "all": 40,
+    "all": 41,
     "recent": 40
   },
   "per_year": [
@@ -33,7 +33,7 @@
     },
     {
       "year": 2022,
-      "citations": 325
+      "citations": 327
     },
     {
       "year": 2023,
@@ -41,15 +41,15 @@
     },
     {
       "year": 2024,
-      "citations": 822
+      "citations": 823
     },
     {
       "year": 2025,
-      "citations": 1040
+      "citations": 1035
     },
     {
       "year": 2026,
-      "citations": 1110
+      "citations": 1133
     }
   ]
 }

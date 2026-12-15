@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T14:57Z",
+ "updated": "2026-12-15T14:28Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 119
+   "count": 124
   },
   {
    "id": "SG",
@@ -13,14 +13,14 @@
    "count": 7
   },
   {
-   "id": "JP",
-   "name": "Japan",
+   "id": "HK",
+   "name": "Hong Kong",
    "count": 6
   },
   {
-   "id": "HK",
-   "name": "Hong Kong",
-   "count": 4
+   "id": "JP",
+   "name": "Japan",
+   "count": 6
   },
   {
    "id": "IN",

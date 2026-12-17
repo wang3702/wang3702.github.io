@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:42Z",
+ "updated": "2026-12-17T13:51Z",
  "since": "2026-11-19",
  "countries": [
   {
@@ -13,14 +13,14 @@
    "count": 7
   },
   {
-   "id": "SG",
-   "name": "Singapore",
+   "id": "JP",
+   "name": "Japan",
    "count": 7
   },
   {
-   "id": "JP",
-   "name": "Japan",
-   "count": 6
+   "id": "SG",
+   "name": "Singapore",
+   "count": 7
   },
   {
    "id": "IN",

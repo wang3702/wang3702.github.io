@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:51Z",
+ "updated": "2026-12-17T06:42Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 127
+   "count": 129
   },
   {
    "id": "HK",
@@ -45,6 +45,11 @@
   {
    "id": "DZ",
    "name": "Algeria",
+   "count": 1
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
    "count": 1
   },
   {

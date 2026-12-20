@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T21:45Z",
+ "updated": "2026-12-20T05:43Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 150
+   "count": 152
   },
   {
    "id": "HK",
@@ -40,7 +40,7 @@
   {
    "id": "VN",
    "name": "Vietnam",
-   "count": 2
+   "count": 3
   },
   {
    "id": "DZ",

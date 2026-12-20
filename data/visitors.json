@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:43Z",
+ "updated": "2026-12-20T12:55Z",
  "since": "2026-11-19",
  "countries": [
   {
@@ -25,7 +25,7 @@
   {
    "id": "IN",
    "name": "India",
-   "count": 4
+   "count": 5
   },
   {
    "id": "CA",
@@ -65,6 +65,11 @@
   {
    "id": "BR",
    "name": "Brazil",
+   "count": 1
+  },
+  {
+   "id": "FR",
+   "name": "France",
    "count": 1
   },
   {

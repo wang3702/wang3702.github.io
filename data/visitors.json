@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:36Z",
+ "updated": "2026-12-23T14:26Z",
  "since": "2026-11-19",
  "countries": [
   {
@@ -80,6 +80,11 @@
   {
    "id": "MA",
    "name": "Morocco",
+   "count": 1
+  },
+  {
+   "id": "PT",
+   "name": "Portugal",
    "count": 1
   },
   {

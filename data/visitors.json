@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T06:49Z",
+ "updated": "2026-12-24T14:28Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 166
+   "count": 167
   },
   {
    "id": "SG",
@@ -70,6 +70,11 @@
   {
    "id": "FR",
    "name": "France",
+   "count": 1
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
    "count": 1
   },
   {

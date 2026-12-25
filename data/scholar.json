@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "profile": "https://scholar.google.com/citations?user=AGS_dK8AAAAJ&hl=en",
   "recent_label": "Since 2021",
   "citations": {
-    "all": 4260,
-    "recent": 4106
+    "all": 4273,
+    "recent": 4102
   },
   "h_index": {
     "all": 28,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2023,
-      "citations": 526
+      "citations": 527
     },
     {
       "year": 2024,
@@ -49,7 +49,7 @@
     },
     {
       "year": 2026,
-      "citations": 1214
+      "citations": 1222
     }
   ]
 }

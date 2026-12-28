@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-28T07:30Z",
+ "updated": "2026-12-28T23:03Z",
  "since": "2026-11-19",
  "countries": [
   {
    "id": "US",
    "name": "United States",
-   "count": 180
+   "count": 182
+  },
+  {
+   "id": "SG",
+   "name": "Singapore",
+   "count": 10
   },
   {
    "id": "HK",
@@ -18,18 +23,13 @@
    "count": 9
   },
   {
-   "id": "SG",
-   "name": "Singapore",
-   "count": 9
+   "id": "IN",
+   "name": "India",
+   "count": 6
   },
   {
    "id": "CN",
    "name": "China",
-   "count": 5
-  },
-  {
-   "id": "IN",
-   "name": "India",
    "count": 5
   },
   {
@@ -41,6 +41,11 @@
    "id": "CA",
    "name": "Canada",
    "count": 3
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "count": 2
   },
   {
    "id": "DZ",
@@ -95,11 +100,6 @@
   {
    "id": "KR",
    "name": "South Korea",
-   "count": 1
-  },
-  {
-   "id": "SE",
-   "name": "Sweden",
    "count": 1
   },
   {

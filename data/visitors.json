@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:03Z",
+ "updated": "2026-12-29T07:44Z",
  "since": "2026-11-19",
  "countries": [
   {
@@ -41,6 +41,11 @@
    "id": "CA",
    "name": "Canada",
    "count": 3
+  },
+  {
+   "id": "KR",
+   "name": "South Korea",
+   "count": 2
   },
   {
    "id": "SE",
@@ -95,11 +100,6 @@
   {
    "id": "PT",
    "name": "Portugal",
-   "count": 1
-  },
-  {
-   "id": "KR",
-   "name": "South Korea",
    "count": 1
   },
   {
